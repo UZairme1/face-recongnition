@@ -1,0 +1,12 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Face Recognition Script",
+            "type": "shell",
+            "command": "python face_recognition_script.py",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}
